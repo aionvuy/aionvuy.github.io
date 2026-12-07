@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-10-19",
-  "checked_at": "2026-12-06",
+  "updated_at": "2026-12-07",
+  "checked_at": "2026-12-07",
   "sales_updated_at": "2026-09-05",
-  "post_sales_updated_at": "2026-10-19",
+  "post_sales_updated_at": "2026-12-07",
   "sales_source": "https://www.gacmotor.uy/ventas",
   "post_sales_source": "https://www.gacmotor.uy/postventas",
   "sales": [
@@ -161,14 +161,6 @@
   ],
   "post_sales": [
     {
-      "name": "Asian Trade (Werner Bernheim)",
-      "department": "Montevideo",
-      "area": "montevideo",
-      "details": [
-        "8 de Octubre 2767 - Montevideo Tel.: 24870304 Cel.: 099719994 www.wernerbernheim.com.uy Horario: 8:00 a 12:30 - 14:00 a 19:00 hs. Lunes a viernes"
-      ]
-    },
-    {
       "name": "El Parque",
       "department": "Montevideo",
       "area": "montevideo",
@@ -190,6 +182,14 @@
       "area": "montevideo",
       "details": [
         "Av. Italia 5127, Montevideo Tel.: 2613 4041 Celular: 095 059 675 Correo: vasa@vladimir.com.uy Horarios: -Lunes a Martes: 8:30 a 12:30 h. 14 a 18:30 h. -Miércoles a Viernes: 8:30 a 12:30 h. 13:30 a 18:30 h."
+      ]
+    },
+    {
+      "name": "Werner Bernheim",
+      "department": "Montevideo",
+      "area": "montevideo",
+      "details": [
+        "Av. 8 de Octubre 2792 Montevideo"
       ]
     },
     {
