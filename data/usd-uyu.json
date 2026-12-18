@@ -1,6 +1,6 @@
 {
-  "rate": 42.8,
-  "rate_updated_at": "2026-12-17T14:07:06.648Z",
-  "checked_at": "2026-12-17T15:05:31+00:00",
+  "rate": 42.7,
+  "rate_updated_at": "2026-12-18T14:06:30.681Z",
+  "checked_at": "2026-12-18T15:00:58+00:00",
   "source": "https://uy.dolarapi.com/v1/cotizaciones/usd"
 }
